@@ -1,0 +1,212 @@
+{
+  "fcg": {
+    "slug": "fcg",
+    "url": "https://www.leagues.football/fcg",
+    "fixture": "Sportfreunde Lotte vs FC Gütersloh",
+    "kickoff": "2026-08-01 12:00:00",
+    "elapsedMin": 24,
+    "hd": "https://eco.live.streaming.leagues.cloud/sportfreundelotte/hd/stream.m3u8",
+    "sd": "https://eco.live.streaming.leagues.cloud/sportfreundelotte/stream.m3u8",
+    "isLive": true
+  },
+  "bvb": {
+    "slug": "bvb",
+    "url": "https://www.leagues.football/bvb",
+    "fixture": "VFL Bochum II vs Borussia Dortmund II",
+    "kickoff": "2026-08-01 12:00:00",
+    "elapsedMin": 24,
+    "hd": "https://eco.live.streaming.leagues.cloud/vflbochumii/hd/stream.m3u8",
+    "sd": "https://eco.live.streaming.leagues.cloud/vflbochumii/md/stream.m3u8",
+    "isLive": true
+  },
+  "emd": {
+    "slug": "emd",
+    "url": "https://www.leagues.football/emd",
+    "fixture": "HSC Hannover vs BSV Kickers Emden",
+    "kickoff": "2026-08-01 12:00:00",
+    "elapsedMin": 24,
+    "hd": "https://classic.live.streaming.leagues.cloud/hsc-hannover/hd/stream.m3u8",
+    "sd": "https://classic.live.streaming.leagues.cloud/hsc-hannover/sd/stream.m3u8",
+    "isLive": true
+  },
+  "sv09": {
+    "slug": "sv09",
+    "url": "https://www.leagues.football/sv09",
+    "fixture": "Bergisch Gladbach vs SG Wattenscheid 09",
+    "kickoff": "2026-08-01 12:00:00",
+    "elapsedMin": 24,
+    "hd": "https://classic.live.streaming.leagues.cloud/sv09/hd/stream.m3u8",
+    "sd": "https://classic.live.streaming.leagues.cloud/sv09/sd/stream.m3u8",
+    "isLive": true
+  },
+  "1fc": {
+    "slug": "1fc",
+    "url": "https://www.leagues.football/1fc",
+    "fixture": "1. FC Köln U21 vs SC Wiedenbrück",
+    "kickoff": "2026-08-01 12:00:00",
+    "elapsedMin": 24,
+    "hd": "https://eco.live.streaming.leagues.cloud/1fcklnu23/hd/stream.m3u8",
+    "sd": "https://eco.live.streaming.leagues.cloud/1fcklnu23/stream.m3u8",
+    "isLive": true
+  },
+  "bmg": {
+    "slug": "bmg",
+    "url": "https://www.leagues.football/bmg",
+    "fixture": "Borussia Mönchengladbach U23 vs SV Rödinghausen",
+    "kickoff": "2026-08-01 12:00:00",
+    "elapsedMin": 24,
+    "hd": "https://eco.live.streaming.leagues.cloud/borussiamonchengladbachu23/hd/stream.m3u8",
+    "sd": "https://eco.live.streaming.leagues.cloud/borussiamonchengladbachu23/md/stream.m3u8",
+    "isLive": true
+  },
+  "scw": {
+    "slug": "scw",
+    "url": "https://www.leagues.football/scw",
+    "fixture": "1. FC Köln U21 vs SC Wiedenbrück",
+    "kickoff": "2026-08-01 12:00:00",
+    "elapsedMin": 24,
+    "hd": "https://eco.live.streaming.leagues.cloud/1fcklnu23/hd/stream.m3u8",
+    "sd": "https://eco.live.streaming.leagues.cloud/1fcklnu23/stream.m3u8",
+    "isLive": true
+  },
+  "s04": {
+    "slug": "s04",
+    "url": "https://www.leagues.football/s04",
+    "fixture": "FC Schalke 04 U23 vs SC Paderborn 07 U23",
+    "kickoff": "2026-08-01 12:00:00",
+    "elapsedMin": 24,
+    "hd": "https://eco.live.streaming.leagues.cloud/fcschalke04u23/hd/stream.m3u8",
+    "sd": "https://eco.live.streaming.leagues.cloud/fcschalke04u23/stream.m3u8",
+    "isLive": true
+  },
+  "scp": {
+    "slug": "scp",
+    "url": "https://www.leagues.football/scp",
+    "fixture": "FC Schalke 04 U23 vs SC Paderborn 07 U23",
+    "kickoff": "2026-08-01 12:00:00",
+    "elapsedMin": 24,
+    "hd": "https://eco.live.streaming.leagues.cloud/fcschalke04u23/hd/stream.m3u8",
+    "sd": "https://eco.live.streaming.leagues.cloud/fcschalke04u23/stream.m3u8",
+    "isLive": true
+  },
+  "hsc": {
+    "slug": "hsc",
+    "url": "https://www.leagues.football/hsc",
+    "fixture": "HSC Hannover vs BSV Kickers Emden",
+    "kickoff": "2026-08-01 12:00:00",
+    "elapsedMin": 24,
+    "hd": "https://classic.live.streaming.leagues.cloud/hsc-hannover/hd/stream.m3u8",
+    "sd": "https://classic.live.streaming.leagues.cloud/hsc-hannover/sd/stream.m3u8",
+    "isLive": true
+  },
+  "weiche": {
+    "slug": "weiche",
+    "url": "https://www.leagues.football/weiche",
+    "fixture": "VfB Lübeck vs SC Weiche Flensburg 08",
+    "kickoff": "2026-08-01 12:00:00",
+    "elapsedMin": 24,
+    "hd": null,
+    "sd": "https://classic.live.streaming.leagues.cloud/lue/sd/stream.m3u8",
+    "isLive": true
+  },
+  "ksv": {
+    "slug": "ksv",
+    "url": "https://www.leagues.football/ksv",
+    "fixture": "KSV Hessen Kassel vs FC Schalke 04",
+    "kickoff": "2026-08-01 12:00:00",
+    "elapsedMin": 24,
+    "hd": "https://classic.live.streaming.leagues.cloud/ksvhessenkassel/hd/stream.m3u8",
+    "sd": "https://classic.live.streaming.leagues.cloud/ksvhessenkassel/sd/stream.m3u8",
+    "isLive": true
+  },
+  "vfl": {
+    "slug": "vfl",
+    "url": "https://www.leagues.football/vfl",
+    "fixture": "VFL Bochum II vs Borussia Dortmund II",
+    "kickoff": "2026-08-01 12:00:00",
+    "elapsedMin": 24,
+    "hd": "https://eco.live.streaming.leagues.cloud/vflbochumii/hd/stream.m3u8",
+    "sd": "https://eco.live.streaming.leagues.cloud/vflbochumii/sd/stream.m3u8",
+    "isLive": true
+  },
+  "sfs": {
+    "slug": "sfs",
+    "url": "https://www.leagues.football/sfs",
+    "fixture": "Westfalia Rhynern vs Sportfreunde Siegen",
+    "kickoff": "2026-08-01 12:00:00",
+    "elapsedMin": 24,
+    "hd": null,
+    "sd": "https://classic.live.streaming.leagues.cloud/westfalia-rhynern/sd/stream.m3u8",
+    "isLive": true
+  },
+  "sfl": {
+    "slug": "sfl",
+    "url": "https://www.leagues.football/sfl",
+    "fixture": "Sportfreunde Lotte vs FC Gütersloh",
+    "kickoff": "2026-08-01 12:00:00",
+    "elapsedMin": 24,
+    "hd": "https://eco.live.streaming.leagues.cloud/sportfreundelotte/hd/stream.m3u8",
+    "sd": "https://eco.live.streaming.leagues.cloud/sportfreundelotte/stream.m3u8",
+    "isLive": true
+  },
+  "schorndorf": {
+    "slug": "schorndorf",
+    "url": "https://www.leagues.football/schorndorf",
+    "fixture": "Schorndorf vs VfR Aalen",
+    "kickoff": "2026-08-01 12:00:00",
+    "elapsedMin": 24,
+    "hd": "https://eco.live.streaming.leagues.cloud/vfraalen/hd/stream.m3u8",
+    "sd": "https://eco.live.streaming.leagues.cloud/vfraalen/stream.m3u8",
+    "isLive": true
+  },
+  "wattenscheid": {
+    "slug": "wattenscheid",
+    "url": "https://www.leagues.football/wattenscheid",
+    "fixture": "Bergisch Gladbach vs SG Wattenscheid 09",
+    "kickoff": "2026-08-01 12:00:00",
+    "elapsedMin": 24,
+    "hd": null,
+    "sd": "https://classic.live.streaming.leagues.cloud/sv09/sd/stream.m3u8",
+    "isLive": true
+  },
+  "svr": {
+    "slug": "svr",
+    "url": "https://www.leagues.football/svr",
+    "fixture": "Borussia Mönchengladbach U23 vs SV Rödinghausen",
+    "kickoff": "2026-08-01 12:00:00",
+    "elapsedMin": 24,
+    "hd": "https://eco.live.streaming.leagues.cloud/borussiamonchengladbachu23/hd/stream.m3u8",
+    "sd": "https://eco.live.streaming.leagues.cloud/borussiamonchengladbachu23/stream.m3u8",
+    "isLive": true
+  },
+  "lue": {
+    "slug": "lue",
+    "url": "https://www.leagues.football/lue",
+    "fixture": "VfB Lübeck vs SC Weiche Flensburg 08",
+    "kickoff": "2026-08-01 12:00:00",
+    "elapsedMin": 24,
+    "hd": null,
+    "sd": "https://classic.live.streaming.leagues.cloud/lue/sd/stream.m3u8",
+    "isLive": true
+  },
+  "aal": {
+    "slug": "aal",
+    "url": "https://www.leagues.football/aal",
+    "fixture": "Schorndorf vs VfR Aalen",
+    "kickoff": "2026-08-01 12:00:00",
+    "elapsedMin": 24,
+    "hd": "https://eco.live.streaming.leagues.cloud/vfraalen/hd/stream.m3u8",
+    "sd": "https://eco.live.streaming.leagues.cloud/vfraalen/stream.m3u8",
+    "isLive": true
+  },
+  "westfalia": {
+    "slug": "westfalia",
+    "url": "https://www.leagues.football/westfalia",
+    "fixture": "Westfalia Rhynern vs Sportfreunde Siegen",
+    "kickoff": "2026-08-01 12:00:00",
+    "elapsedMin": 24,
+    "hd": "https://classic.live.streaming.leagues.cloud/westfalia-rhynern/hd/stream.m3u8",
+    "sd": "https://classic.live.streaming.leagues.cloud/westfalia-rhynern/sd/stream.m3u8",
+    "isLive": true
+  }
+}
