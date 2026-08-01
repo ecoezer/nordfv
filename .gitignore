@@ -1,0 +1,12 @@
+node_modules/
+cookies.json
+storage.json
+found_streams.txt
+stream_manifest.txt
+stream_*.json
+screenshot-*.png
+ss_*.png
+match_*.png
+error.png
+*.log
+.env
